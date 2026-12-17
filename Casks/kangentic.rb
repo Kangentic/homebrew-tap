@@ -1,9 +1,9 @@
 cask "kangentic" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.73.0"
-  sha256 arm:   "4e75656f1eb0607ed722dc348bf8f65d474860914d058244d0c5a033a4edf761",
-         intel: "28a5790c668d5274eb731bea5850cab3e3708e2a36b78f03d845d89e661e73cc"
+  version "0.73.1"
+  sha256 arm:   "3ff76c6e2471794ad83e1b036bbe8ceaf76223c1352d463cbf3c577ae81db213",
+         intel: "8860fa49c069a5e597f0ae5cbf3ed21994f10b085f2e3af6b3e92ed97c3f34f2"
 
   url "https://github.com/Kangentic/kangentic/releases/download/v#{version}/Kangentic-#{version}-#{arch}.dmg"
   name "Kangentic"
